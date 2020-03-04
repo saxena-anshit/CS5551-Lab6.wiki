@@ -29,6 +29,7 @@ VS Code, node.js, express.js
 ![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/8.JPG)
 ![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/9.JPG)
 ![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/10.JPG)
+### CLI outputs to commands
 ![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/11.JPG)
 ![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/12.JPG)
 
