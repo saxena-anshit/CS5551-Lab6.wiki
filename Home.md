@@ -24,6 +24,7 @@ VS Code, node.js, express.js
 ![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/4.JPG)
 ![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/5.JPG)
 ![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/6.JPG)
+### Code - notes.js
 ![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/7.JPG)
 ![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/8.JPG)
 ![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/9.JPG)
@@ -33,7 +34,7 @@ VS Code, node.js, express.js
 
 
 ## GitHub Repository
-https://github.com/AustinFuller/CS5551-Lab4
+https://github.com/saxena-anshit/CS5551-Lab6/wiki
 
 ## YouTube link
 https://youtu.be/gPAXZCZOUl0
