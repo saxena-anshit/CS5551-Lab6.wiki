@@ -11,7 +11,7 @@ Perform the exercise using Yargs Module.
 
 No UI is needed, create functions using the given source code & express framework
 
-##This project was developed by Ansh.
+## This project was developed by Ansh.
 
 ## Tools/Technologies used
 VS Code, node.js, express.js
@@ -19,12 +19,17 @@ VS Code, node.js, express.js
 ## Screenshots
 ### Code - app.js
 ![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/1.JPG)
-![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/1.JPG)
-![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/1.JPG)
-![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/1.JPG)
-![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/1.JPG)
-![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/1.JPG)
-![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/1.JPG)
+![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/2.JPG)
+![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/3.JPG)
+![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/4.JPG)
+![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/5.JPG)
+![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/6.JPG)
+![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/7.JPG)
+![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/8.JPG)
+![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/9.JPG)
+![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/10.JPG)
+![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/11.JPG)
+![](https://github.com/saxena-anshit/CS5551-Lab6/blob/master/screenshots/12.JPG)
 
 
 ## GitHub Repository
